@@ -23,3 +23,6 @@ This is a repository to demonstrate the scanning and correlation capabilities of
 | `IMAGE_NAME`     | The name for the container image                                     |
 | `IMAGE_TAG`      | The tag for the container image                                      |
 | `WIZ_ENV`        | The Wiz Environment to utilize for Wiz CLI scanning (Default: 'app') |
+
+
+WOOOHOOOO Look at me updating a readme file.
